@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Portal Estudiantil de Economía">
+  <rect width="120" height="120" rx="24" fill="#003087"/>
+  <path d="M60 13c18 12 34 14 45 15v23c0 29-18 49-45 61-27-12-45-32-45-61V28c11-1 27-3 45-15Z" fill="#ffffff" stroke="#f0a500" stroke-width="5"/>
+  <path d="M60 25v73M29 59h62" stroke="#003087" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="39" y="52" font-size="24" font-family="Georgia, serif" font-weight="700" fill="#003087">β</text>
+  <text x="69" y="52" font-size="24" font-family="Georgia, serif" font-weight="700" fill="#003087">Σ</text>
+  <text x="38" y="84" font-size="28" font-family="Georgia, serif" font-weight="700" fill="#003087">Π</text>
+  <text x="72" y="84" font-size="27" font-family="Georgia, serif" font-weight="700" fill="#003087">π</text>
+</svg>

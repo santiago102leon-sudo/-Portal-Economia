@@ -1,0 +1,19 @@
+{
+  "name": "Portal Estudiantil de Economía",
+  "short_name": "Economía UCuenca",
+  "description": "Repositorio, sílabos, herramientas académicas, IA y fuentes de datos económicos para estudiantes de Economía.",
+  "lang": "es-EC",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#003087",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
